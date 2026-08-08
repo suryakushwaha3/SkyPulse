@@ -1,7 +1,7 @@
  # ☁️ SkyPlus
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/suryakushwaha3/SkyPulse/8554fa98950c0b390ebd8820fcc71d6bd5248933/icons.png" width="200" alt="SkyPlus Weather App">
+  <img src="https://raw.githubusercontent.com/suryakushwaha3/SkyPulse/8554fa98950c0b390ebd8820fcc71d6bd5248933/icons.png" width="100" alt="SkyPlus Weather App">
 </p>
 
 <h3 align="center">🌤️ Modern Weather Application for Android</h3>
