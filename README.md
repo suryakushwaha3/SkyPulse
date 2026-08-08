@@ -1,65 +1,116 @@
-from pathlib import Path
-import pypandoc
-import shutil
-
-readme_text = """# ☁️ SkyPlus — Weather App
+ # ☁️ SkyPlus
 
 <p align="center">
-  <strong>A modern, fast and beautiful Android weather application</strong><br>
-  Real-time weather information with a clean dark UI and smooth user experience.
+  <img src="https://raw.githubusercontent.com/suryakushwaha3/SkyPulse/76a7730ee38f64d7fc90d53c5188182b6bf822f1/Screenshot_20260808_195825.png" width="280" alt="SkyPlus Weather App">
 </p>
 
+<h3 align="center">🌤️ Modern Weather Application for Android</h3>
+
 <p align="center">
-  <img src="screenshots/skyplus-weather.png" alt="SkyPlus Weather App" width="320">
+  A clean, modern and professional weather application built with Kotlin and Jetpack Compose.
 </p>
 
 ---
 
 ## ✨ Features
 
-- 🌡️ **Real-Time Weather** — View current temperature and weather conditions.
-- 📍 **Location Search** — Search weather by city/location.
-- 🌤️ **Weather Overview** — Temperature, feels-like temperature, high & low.
-- 💨 **Wind Information** — Current wind speed.
+- 🌡️ **Real-Time Weather** — Get current weather information.
+- 📍 **Location Search** — Search weather by city or location.
+- 🌤️ **Current Conditions** — Temperature and weather condition details.
+- 🌡️ **Feels Like Temperature** — View the real-feel temperature.
+- 🔥 **High & Low Temperature** — Daily temperature range.
+- 💨 **Wind Speed** — Current wind speed information.
 - 💧 **Humidity** — Current humidity percentage.
-- ☀️ **UV Index** — UV level information.
-- 🕐 **Hourly Forecast** — Check upcoming hourly weather conditions.
-- 📅 **Daily Forecast** — View upcoming days with high/low temperatures.
-- 🔔 **Weather Notifications** — Receive important weather alerts.
-- ⚙️ **Settings** — Customize temperature unit, notifications and appearance.
-- 🌙 **Dark Theme** — Professional dark interface with modern cyan accents.
-- 📱 **Responsive UI** — Designed for a smooth Android experience.
+- ☀️ **UV Index** — Current UV level.
+- 🕐 **Hourly Forecast** — View upcoming hourly weather conditions.
+- 📅 **Daily Forecast** — View upcoming weather forecasts.
+- 🔔 **Push Notifications** — Receive severe weather alerts.
+- ⚙️ **Settings** — Customize app preferences.
+- 🌡️ **Temperature Unit** — Support for Celsius/Fahrenheit.
+- 🌙 **Dark Theme** — Beautiful dark mode interface.
+- 📱 **Responsive UI** — Optimized Android user interface.
 
-## 🎨 UI Highlights
+---
 
-SkyPlus focuses on a clean and professional weather experience:
+## 🎨 UI & Design
 
-- Modern dark-mode interface
-- Minimal card-based design
+SkyPlus comes with a modern and clean weather dashboard designed for a smooth user experience.
+
+### Design Highlights
+
+- Modern dark UI
 - Cyan accent color
-- Clear weather icons
-- Easy-to-read temperature information
-- Smooth and intuitive navigation
+- Rounded cards
+- Clean typography
+- Weather icons
+- Easy-to-read information
+- Professional settings screen
+- Responsive Jetpack Compose UI
 
-## 🛠️ Tech Stack
-
-- **Kotlin**
-- **Jetpack Compose**
-- **Material 3**
-- **MVVM Architecture**
-- **Coroutines**
-- **REST API**
-- **Android SDK**
+---
 
 ## 📱 Screenshots
 
-| Weather Dashboard | Settings |
+### 🌤️ Weather Dashboard
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/suryakushwaha3/SkyPulse/76a7730ee38f64d7fc90d53c5188182b6bf822f1/Screenshot_20260808_195825.png"
+    width="280"
+    alt="SkyPlus Weather Dashboard"
+  />
+</p>
+
+### ⚙️ Settings
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/suryakushwaha3/SkyPulse/76a7730ee38f64d7fc90d53c5188182b6bf822f1/Screenshot_20260808_200006.png"
+    width="280"
+    alt="SkyPlus Settings"
+  />
+</p>
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Usage |
 |---|---|
-| <img src="screenshots/skyplus-weather.png" width="280"> | <img src="screenshots/skyplus-settings.png" width="280"> |
+| **Kotlin** | Primary programming language |
+| **Jetpack Compose** | Modern Android UI |
+| **Material 3** | UI components and design |
+| **MVVM** | Application architecture |
+| **Coroutines** | Asynchronous programming |
+| **REST API** | Weather data |
+| **Android SDK** | Android application development |
 
-## 🚀 Getting Started
+---
 
-### 1. Clone the repository
+## 🏗️ Architecture
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+SkyPlus follows the **MVVM (Model-View-ViewModel)** architecture.
+
+```text
+┌──────────────────────────┐
+│          UI              │
+│     Jetpack Compose      │
+└────────────┬─────────────┘
+             │
+             ▼
+┌──────────────────────────┐
+│       ViewModel          │
+│     State Management     │
+└────────────┬─────────────┘
+             │
+             ▼
+┌──────────────────────────┐
+│       Repository         │
+│     Data Management      │
+└────────────┬─────────────┘
+             │
+             ▼
+┌──────────────────────────┐
+│        REST API          │
+│     Weather Service      │
+└──────────────────────────┘
